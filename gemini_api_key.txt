@@ -1,0 +1,8 @@
+# Chave da API do Google Gemini
+# Mantenha este arquivo seguro e não compartilhe
+
+GEMINI_API_KEY=AIzaSyDLJWwi_ZGAKReCswED1cL6ZlK_69WIGaQ
+
+# Para usar em Python:
+# import os
+# api_key = os.getenv('GEMINI_API_KEY') or 'AIzaSyDLJWwi_ZGAKReCswED1cL6ZlK_69WIGaQ'
